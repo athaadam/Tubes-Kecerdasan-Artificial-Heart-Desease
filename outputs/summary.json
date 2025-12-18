@@ -1,0 +1,114 @@
+{
+  "dataset_overview": {
+    "shape": [
+      303,
+      14
+    ],
+    "columns": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal",
+      "target"
+    ],
+    "dtypes": {
+      "age": "int64",
+      "sex": "int64",
+      "cp": "int64",
+      "trestbps": "int64",
+      "chol": "int64",
+      "fbs": "int64",
+      "restecg": "int64",
+      "thalach": "int64",
+      "exang": "int64",
+      "oldpeak": "float64",
+      "slope": "int64",
+      "ca": "int64",
+      "thal": "int64",
+      "target": "int64"
+    },
+    "missing": {
+      "age": 0,
+      "sex": 0,
+      "cp": 0,
+      "trestbps": 0,
+      "chol": 0,
+      "fbs": 0,
+      "restecg": 0,
+      "thalach": 0,
+      "exang": 0,
+      "oldpeak": 0,
+      "slope": 0,
+      "ca": 0,
+      "thal": 0,
+      "target": 0
+    },
+    "class_distribution": {
+      "1": 165,
+      "0": 138
+    }
+  },
+  "best_params": {
+    "clf__C": 0.03162277660168379,
+    "clf__class_weight": "balanced",
+    "clf__penalty": "l2",
+    "clf__solver": "lbfgs"
+  },
+  "cv_best_score_f1_macro": 0.8315065527826105,
+  "test_best": {
+    "name": "LogisticRegression",
+    "metrics": {
+      "accuracy": 0.7868852459016393,
+      "precision_macro": 0.8035714285714286,
+      "recall_macro": 0.775974025974026,
+      "f1_macro": 0.7783058428850993,
+      "precision_micro": 0.7868852459016393,
+      "recall_micro": 0.7868852459016393,
+      "f1_micro": 0.7868852459016393,
+      "confusion_matrix": [
+        [
+          18,
+          10
+        ],
+        [
+          3,
+          30
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           0       0.86      0.64      0.73        28\n           1       0.75      0.91      0.82        33\n\n    accuracy                           0.79        61\n   macro avg       0.80      0.78      0.78        61\nweighted avg       0.80      0.79      0.78        61\n"
+    }
+  },
+  "test_baseline": {
+    "name": "DummyClassifier",
+    "metrics": {
+      "accuracy": 0.6229508196721312,
+      "precision_macro": 0.6194444444444445,
+      "recall_macro": 0.6163419913419914,
+      "f1_macro": 0.6163522012578616,
+      "precision_micro": 0.6229508196721312,
+      "recall_micro": 0.6229508196721312,
+      "f1_micro": 0.6229508196721312,
+      "confusion_matrix": [
+        [
+          15,
+          13
+        ],
+        [
+          10,
+          23
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           0       0.60      0.54      0.57        28\n           1       0.64      0.70      0.67        33\n\n    accuracy                           0.62        61\n   macro avg       0.62      0.62      0.62        61\nweighted avg       0.62      0.62      0.62        61\n"
+    }
+  },
+  "report_path": "report\\report.md"
+}
